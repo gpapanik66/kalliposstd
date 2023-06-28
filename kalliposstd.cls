@@ -379,7 +379,7 @@
   \begin{changemargin}{3.5cm}{0pt}\begin{tabular}{l}}{\end{tabular}\end{changemargin}}
 %%
 \NewDocumentCommand\copyrightpage{m m m o o o m}{%
-   \ifcustombook\vspace*{2cm}\scriptsize\else\vspace*{8cm}\fi
+   \ifcustombook\vspace*{2cm}\scriptsize\else\vspace*{6cm}\fi
 
    \noindent{Τίτλος πρωτοτύπου: «\em\@mypdftitle»}\\
    \noindent\textbf{Copyright\ ©\ \@pdfyear, ΚΑΛΛΙΠΟΣ, ΑΝΟΙΚΤΕΣ  ΑΚΑΔΗΜΑΪΚΕΣ ΕΚΔΟΣΕΙΣ.}

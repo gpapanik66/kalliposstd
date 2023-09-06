@@ -382,7 +382,7 @@
    \ifcustombook\vspace*{2cm}\scriptsize\else\vspace*{6cm}\fi
 
    \noindent{Τίτλος πρωτοτύπου: «\em\@mypdftitle»}\\
-   \noindent\textbf{Copyright\ ©\ \@pdfyear, ΚΑΛΛΙΠΟΣ, ΑΝΟΙΚΤΕΣ  ΑΚΑΔΗΜΑΪΚΕΣ ΕΚΔΟΣΕΙΣ.}
+   \noindent\textbf{Copyright\ ©\ \@pdfyear, ΚΑΛΛΙΠΟΣ, ΑΝΟΙΚΤΕΣ  ΑΚΑΔΗΜΑΪΚΕΣ ΕΚΔΟΣΕΙΣ (ΣΕΑΒ & ΕΛΚΕ-ΕΜΠ).}
 
    \ifnonderivative%
    \noindent\includegraphics[scale=1]{logos/by-nc-nd.eu.pdf}

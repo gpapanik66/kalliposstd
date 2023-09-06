@@ -438,5 +438,5 @@
 %% captions
 %%%%%%%%%%%%%
 \RequirePackage[margin=10pt,font=small,labelfont=bf,
-labelsep=default,textfont=it,justification=justified,format=hang]{caption}
+labelsep=default,textfont=it,justification=justified]{caption}
 \endinput

@@ -22,7 +22,7 @@
 %The Current Maintainer of this work is Apostolos Syropoulos.
 %
 %This work consists of the file : kalliposstd.cls
-%Current version 1.01 - Date: 23/02/2023
+%Current version 1.02 - Date: 14/07/2024
 % ------------------------------------------
 %This work was funded by:
 % -------------------------------------------
@@ -30,7 +30,7 @@
 % through the Ministry of Education, Research and Religious Affairs
 %-----------------------------------------
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{kalliposstd}[2023/02/23 kallipos LaTeX class]
+\ProvidesClass{kalliposstd}[2024/07/14 kallipos LaTeX class]
 \newif\ifcustombook
 \custombookfalse
 \newif\ifdraft
@@ -331,8 +331,8 @@
 %%%%%%%%%%%% Front matter
 %%%%%%%%%%%%
 \RequirePackage{pdfpages}
-\RequirePackage{hyperxmp}
 \RequirePackage{hyperref}
+\RequirePackage{hyperxmp}
 %\definecolor{MustardYellow}{cmyk}{0.0, 0.23, 1.0 0.12}
 \NewDocumentCommand\soletitlepage{m}{%
    \pagestyle{empty}%

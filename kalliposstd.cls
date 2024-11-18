@@ -184,7 +184,7 @@
 \titleformat{\section}{\sectionfont}{\thesection\ #1}{1em}{}
 \titleformat{name=\section,numberless}{\sectionfont}{#1}{1em}{}
 \titleformat{\subsection}{\subsectionfont}{\thesubsection\ #1}{1em}{}
-\titleformat{name=\subsection,numberless}{\subsectionfont}{\#1}{1em}{}
+\titleformat{name=\subsection,numberless}{\subsectionfont}{#1}{1em}{}
 \titleformat{\subsubsection}{\subsubsectionfont}{\thesubsubsection\ #1}{1em}{}
 \titleformat{name=\subsubsection,numberless}{\subsubsectionfont}{#1}{1em}{}
 \titleformat{\paragraph}[runin]{\paragraphfont}{\theparagraph\ #1}{1em}{}

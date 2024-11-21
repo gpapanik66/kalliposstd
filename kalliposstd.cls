@@ -434,6 +434,20 @@
 \begin{flushright}
 \begin{minipage}{205pt}
 \large}{\end{minipage}\end{flushright}\hfill}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+clear page headers in blank double pages
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\org@cleardoublepage}{}
+\let\org@cleardoublepage\cleardoublepage
+\renewcommand*{\cleardoublepage}{%
+\clearpage
+\begingroup
+\pagestyle{empty}%
+\org@cleardoublepage
+\endgroup
+}
+\def\mycleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+    \hbox{}\thispagestyle{empty}\newpage\if@twocolumn\hbox{}\newpage\fi\fi\fi}
 %%%%%%%%%%%%%
 %% captions
 %%%%%%%%%%%%%
